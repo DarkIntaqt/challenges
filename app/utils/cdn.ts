@@ -1,7 +1,7 @@
 import type { GameMode } from "./challenges";
 import type { Tier } from "./tier";
 
-export const cdnDomain = "https://cdn.yearin.lol";
+export const cdnDomain = "https://cdn.challenges.gg";
 const cdnPath = cdnDomain + "/cupcake/";
 
 const dataPath = cdnDomain + "/cgg-data/";
